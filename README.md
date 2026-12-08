@@ -215,8 +215,8 @@ To install locally:
 
 ```sh
 npm run package
-npx --yes @vscode/vsce package --no-dependencies   # produces versori-vscode-0.1.0.vsix
-code --install-extension versori-vscode-0.1.0.vsix
+npx --yes @vscode/vsce package --no-dependencies   # produces versori-vscode-0.1.1.vsix
+code --install-extension versori-vscode-0.1.1.vsix
 ```
 
 ### `versori.cliPath`
